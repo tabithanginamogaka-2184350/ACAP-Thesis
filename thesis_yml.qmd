@@ -1,0 +1,52 @@
+---
+project:
+  type: book
+
+book:
+  title: "Msc Thesis"
+  author: "Tabitha Mogaka"
+  date: "12/3/2026"
+  chapters:
+    - index.qmd
+    - Chapters/Chapter 1.qmd
+    - Chapters/Chapter 2.qmd
+    - Chapters/Chapter 3.qmd
+    - Chapters/Chapter 4.qmd
+    - Chapters/Chapter 5.qmd
+    - Chapters/References.qmd
+    - Chapters/Appendix.qmd
+
+bibliography: references.bib
+bibliographystyle: apa
+
+format:
+  pdf:
+    documentclass: book
+    papersize: a4
+    fontsize: 12pt
+    margin-left: 1.5in
+    margin-right: 1in
+    include-in-header:
+      text: |
+        \usepackage{setspace}
+        \usepackage{booktabs}
+        \usepackage{multirow}
+        \usepackage{float}
+        \usepackage{graphicx}
+    pdf-engine: lualatex
+    include-before-body: "C:/Users/tabby/OneDrive/Documents/Msc Thesis_Quarto/thesis_quarto/Frontespizio.tex"
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    colorlinks: true
+    fontfamily: times
+---
+
+
+
+
+
+
+
+
+
